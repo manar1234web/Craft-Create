@@ -37,9 +37,6 @@ Defines the relational tables, primary/foreign keys, and referential integrity c
 
 ## 💻 SQL Implementation & Execution Screenshots
 
-<details>
-<summary>Click to expand or collapse SQL & Execution screenshots</summary>
-
 ### 1. Tables & Sample Data (`DDL` & `DML`)
 
 #### Create Table — `Project`
@@ -189,8 +186,6 @@ Demonstrates primary key duplicate rejection when enrolling the same member twic
 Demonstrates foreign key validation (`enrollment_ibfk_1`) when referencing a non-existent member.
 
 ![Interface 5 Foreign Key Error](interface-5.jpg)
-
-</details>
 
 ---
 
