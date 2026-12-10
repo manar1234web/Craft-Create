@@ -26,12 +26,16 @@ A centralized **MySQL** relational database system designed for a Maker & Creato
 ### Enhanced Entity-Relationship Diagram (EERD)
 Models the hub's entities, specialization hierarchies (`Person` → `Member` / `Staff` and `Member` → `Hobbyist` / `ContentCreator`), relationships, and weak entities.
 
-- [`MakerHub_EERD.pdf`](MakerHub_EERD.pdf)
+![Enhanced Entity-Relationship Diagram](MakerHub_EERD.png)
+
+<sub>Reference document: <a href="MakerHub_EERD.pdf">MakerHub_EERD.pdf</a></sub>
 
 ### Relational Schema
 Defines the relational tables, primary/foreign keys, and referential integrity constraints derived from the EERD.
 
-- [`MakerHub_Schema.pdf`](MakerHub_Schema.pdf)
+![Relational Schema](MakerHub_Schema.jpg)
+
+<sub>Reference document: <a href="MakerHub_Schema.pdf">MakerHub_Schema.pdf</a></sub>
 
 ---
 
@@ -195,3 +199,6 @@ Demonstrates foreign key validation (`enrollment_ibfk_1`) when referencing a non
 - **Manar Alsubaihi**
 - **Montaha AlRashed**
 - **Noor Alwakel**
+```[cite: 23, 24]
+
+هل في أي تعديل ثاني تبين نضيفه في ملف **Craft & Create**؟
