@@ -33,7 +33,7 @@ Models the hub's entities, specialization hierarchies (`Person` → `Member` / `
 ### Relational Schema
 Defines the relational tables, primary/foreign keys, and referential integrity constraints derived from the EERD.
 
-![Relational Schema](MakerHub_Schema.jpg)
+![Relational Schema](MakerHub_Schema.png)
 
 <sub>Reference document: <a href="MakerHub_Schema.pdf">MakerHub_Schema.pdf</a></sub>
 
