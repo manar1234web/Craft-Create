@@ -201,4 +201,3 @@ Demonstrates foreign key validation (`enrollment_ibfk_1`) when referencing a non
 - **Noor Alwakel**
 ```[cite: 23, 24]
 
-هل في أي تعديل ثاني تبين نضيفه في ملف **Craft & Create**؟
