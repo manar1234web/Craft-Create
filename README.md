@@ -82,7 +82,7 @@ A centralized **MySQL** relational database system designed for a Maker & Creato
 * **Verify Booking Table After Transaction (`SELECT * FROM Booking`):**
   ![Select From Booking](19.jpg)
 * **Verify Booking Table (`SELECT * FROM Booking` — `20_2.jpg`):**
-  ![Select From Booking 20_2](20_2.jpg)
+  ![Select From Booking 20_2](20.jpg)
 
 ### 4. Indexes & Query Optimization
 * **Create Indexes (`idx_workshop_category`, `idx_equipment_type`):**
@@ -105,4 +105,3 @@ A centralized **MySQL** relational database system designed for a Maker & Creato
 * **Montaha AlRashed**
 * **Noor Alwakel**
 
-ارفعي `20_2.jpg` إلى `23.jpg` بنفس أسمائها، وإذا عندك صور إضافية بعدها أرسليها وأضيفها لكِ مباشرة!
