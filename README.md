@@ -92,9 +92,20 @@ A centralized **MySQL** relational database system designed for a Maker & Creato
 * **Execution Plan Analysis (`EXPLAIN SELECT * FROM Workshop WHERE Category = 'Content'`):**
   ![Explain Select From Workshop](23.jpg)
 
+### 5. Application Interface & Live Database Integration
+* **Main Interface — Upcoming Workshops & Live Connection (`makerhub`):**
+  ![Interface 1 Main Screen](interface-1.jpg)
+* **Successful Workshop Enrollment (`Member 5` enrolled in Workshop `101`):**
+  ![Interface 2 Enrollment Success](interface-2.jpg)
+* **Capacity Trigger Check via UI (`Workshop is full` on Workshop `104`):**
+  ![Interface 3 Workshop Full](interface-3.jpg)
+* **Primary Key Constraint Check via UI (`Duplicate entry '5-101' for key 'enrollment.PRIMARY'`):**
+  ![Interface 4 Duplicate Enrollment](interface-4.jpg)
+* **Foreign Key Constraint Check via UI (`enrollment_ibfk_1` referencing `member`):**
+  ![Interface 5 Foreign Key Error](interface-5.jpg)
+
 </details>
 
-*(More SQL & implementation screenshots will be added progressively)*
 
 ---
 
