@@ -1,11 +1,11 @@
-# 🛠️ Craft & Create — Maker & Creator Hub Management System
+#  Craft & Create — Maker & Creator Hub Management System
 
-## 📌 Overview
+##  Overview
 A centralized **MySQL** relational database system designed for a Maker & Creator Hub to manage workshops, equipment bookings, material inventory, and member projects. It eliminates double-booked equipment, enforces workshop seat capacities, automatically tracks material stock levels, and monitors project milestones.
 
 ---
 
-## ✨ Features
+##  Features
 - **Specialization Hierarchies (EERD):** Models `Person` as a Disjoint/Total superclass (`Member`, `Staff`) and `Member` as an Overlapping/Partial superclass (`Hobbyist`, `ContentCreator`).
 - **Equipment Conflict Prevention:** Organizes equipment reservations (`Booking`) with start and end times to prevent double bookings.
 - **Workshop Capacity Control:** Enforces seat limits automatically via database triggers (`trg_check_capacity`) upon member enrollment.
@@ -15,13 +15,13 @@ A centralized **MySQL** relational database system designed for a Maker & Creato
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 - **Architecture Type:** Centralized Client-Server (3-Tier: Interface → Application → MySQL Database)
 - **Network Type:** Local Area Network (LAN) connecting front desk and workshop stations to the central database server
 
 ---
 
-## 📐 Database Design & Diagrams
+##  Database Design & Diagrams
 
 ### Enhanced Entity-Relationship Diagram (EERD)
 Models the hub's entities, specialization hierarchies (`Person` → `Member` / `Staff` and `Member` → `Hobbyist` / `ContentCreator`), relationships, and weak entities.
@@ -39,7 +39,7 @@ Defines the relational tables, primary/foreign keys, and referential integrity c
 
 ---
 
-## 💻 SQL Implementation & Execution Screenshots
+##  SQL Implementation & Execution Screenshots
 
 ### 1. Tables & Sample Data (`DDL` & `DML`)
 
@@ -199,5 +199,4 @@ Demonstrates foreign key validation (`enrollment_ibfk_1`) when referencing a non
 - **Manar Alsubaihi**
 - **Montaha AlRashed**
 - **Noor Alwakel**
-```[cite: 23, 24]
 
